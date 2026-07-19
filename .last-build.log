@@ -1,0 +1,35 @@
+Reading additional input from stdin...
+OpenAI Codex v0.144.4
+--------
+workdir: /Users/jamzjamorol/workshop/microtoast
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR] (network access enabled)
+reasoning effort: high
+reasoning summaries: none
+session id: 019f7994-8a52-7de1-967b-7d4373f0cd1f
+--------
+user
+You are the Venice family's Workshop build crew. Project: microtoast — A tiny (<2KB) zero-dependency, accessible, themeable toast/notification web component — ARIA live regions, stacking, auto-dismiss, no framework.
+
+SHIP DAY — finish and polish this into a complete, releasable v0.1: working code, a real README with a usage example, an MIT LICENSE, and a package.json if it's a JS lib. It will be auto-published PUBLIC today.
+
+Hard rules:
+- This is a PUBLIC open-source tool for the world. Keep it small, dependency-free where possible, genuinely useful, and honest — no fictional features, no half-finished stubs left as the entrypoint.
+- NEVER put secrets, API keys, tokens, personal data, or client/Venice-internal information in any file. This repo is public.
+- Maintain: a real README.md (with a usage example), an MIT LICENSE, and clean code. If a JS library, keep a package.json.
+- Work only in this directory. Do not touch anything outside it.
+- When done, the project must actually run/render — if there's an index.html it must render with no console errors.
+
+Make the change, then stop. Do not narrate.
+warning: Configured service tier `flex` is not advertised as supported for model `gpt-5.5` and will be omitted from requests.
+warning: Exceeded skills context budget of 2%. All skill descriptions were removed and 3 additional skills were not included in the model-visible skills list.
+hook: SessionStart
+hook: SessionStart
+hook: SessionStart Failed
+hook: SessionStart Completed
+hook: UserPromptSubmit
+hook: UserPromptSubmit Completed
+ERROR: You've hit your usage limit. Upgrade to Plus to continue using Codex (https://chatgpt.com/explore/plus), or try again at Aug 14th, 2026 5:30 PM.
+ERROR: You've hit your usage limit. Upgrade to Plus to continue using Codex (https://chatgpt.com/explore/plus), or try again at Aug 14th, 2026 5:30 PM.
