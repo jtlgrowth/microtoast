@@ -1,0 +1,11 @@
+{
+  "name": "microtoast",
+  "version": "0.1.0",
+  "description": "Tiny zero-dependency accessible themeable toast/notification component. ARIA live regions, stacking, auto-dismiss, no framework.",
+  "main": "microtoast.js",
+  "files": ["microtoast.js", "microtoast.css", "README.md", "LICENSE"],
+  "keywords": ["toast", "notification", "snackbar", "accessible", "aria", "zero-dependency", "vanilla-js", "web-component"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/whereisdotva-gif/microtoast.git" },
+  "sideEffects": ["*.css"]
+}

@@ -1,0 +1,80 @@
+/* microtoast base styles. Override the --mt-* tokens to theme; every colour and
+   the radius/shadow come from variables so it inherits your design system. */
+.microtoast-region {
+  --mt-bg: #1c1c22;
+  --mt-fg: #f2f2f5;
+  --mt-radius: 10px;
+  --mt-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+  --mt-info: #5fa8d8;
+  --mt-success: #5cb97f;
+  --mt-error: #e0565f;
+  --mt-warn: #e0b64a;
+  position: fixed;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 18px;
+  pointer-events: none; /* clicks pass through the gaps; toasts re-enable below */
+  max-width: min(360px, calc(100vw - 32px));
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+.microtoast-top-left { top: 0; left: 0; }
+.microtoast-top-right { top: 0; right: 0; }
+.microtoast-bottom-left { bottom: 0; left: 0; }
+.microtoast-bottom-right { bottom: 0; right: 0; }
+
+.microtoast {
+  pointer-events: auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: var(--mt-bg);
+  color: var(--mt-fg);
+  border-radius: var(--mt-radius);
+  box-shadow: var(--mt-shadow);
+  border-left: 3px solid var(--mt-info);
+  padding: 12px 14px;
+  font-size: 14px;
+  line-height: 1.4;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.22s ease, transform 0.22s ease;
+}
+.microtoast[data-in] { opacity: 1; transform: translateY(0); }
+.microtoast[data-leaving] { opacity: 0; transform: translateY(8px); }
+.microtoast--success { border-left-color: var(--mt-success); }
+.microtoast--error { border-left-color: var(--mt-error); }
+.microtoast--warn { border-left-color: var(--mt-warn); }
+
+.microtoast__msg { flex: 1; min-width: 0; }
+.microtoast__close {
+  flex-shrink: 0;
+  background: none;
+  border: none;
+  color: inherit;
+  opacity: 0.6;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 2px;
+  border-radius: 4px;
+}
+.microtoast__close:hover { opacity: 1; }
+.microtoast__close:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; opacity: 1; }
+
+/* screen-reader-only live region */
+.microtoast-sr {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .microtoast { transition: opacity 0.15s linear; transform: none; }
+  .microtoast[data-in], .microtoast[data-leaving] { transform: none; }
+}

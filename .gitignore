@@ -1,0 +1,4 @@
+node_modules/
+.DS_Store
+.last-build.log
+.gate-render.png
